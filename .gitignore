@@ -1,0 +1,104 @@
+# ===================
+# CS 5330 Project 1
+# ===================
+
+# Compiled files
+*.o
+*.out
+*.exe
+
+# Executables (bin folder)
+bin/
+*.dSYM/
+
+# Build artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile.cmake
+
+# ===================
+# ONNX Runtime
+# ===================
+onnxruntime-osx-arm64-*/
+onnxruntime/
+*.onnx
+
+# ===================
+# Data files
+# ===================
+data/*.jpg
+data/*.jpeg
+data/*.png
+data/*.bmp
+data/screenshot_*.jpg
+# Keep model and cascade files
+!data/model_fp16.onnx
+!data/haarcascade_frontalface_alt2.xml
+
+# ===================
+# macOS
+# ===================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Thumbnails
+Thumbs.db
+
+# ===================
+# IDE / Editor
+# ===================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+
+# CLion / IntelliJ
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.#*
+
+# ===================
+# Miscellaneous
+# ===================
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Archives (don't commit zips)
+*.zip
+*.tar.gz
+*.rar
+
+# PDF report (submit separately)
+# report.pdf
+
+
+#Data
+.data/
